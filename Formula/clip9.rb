@@ -2,28 +2,28 @@
 class Clip9 < Formula
   desc "自托管的跨设备剪贴板：单文件服务端，前端已编在二进制里"
   homepage "https://github.com/Jonnyan404/clip9"
-  version "0.4.2"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Jonnyan404/clip9/releases/download/v0.4.2/clip9-cli-v0.4.2-macos-aarch64.tar.gz"
-      sha256 "38066d90e37db646924a725703a4b3d639460692faea77901a305eeeffad1780"
+      url "https://github.com/Jonnyan404/clip9/releases/download/v0.5.0/clip9-cli-v0.5.0-macos-aarch64.tar.gz"
+      sha256 "b0377b7ede5e2cf8f0b30271737ad8736fa2f2f95d56efa8664275fb69a80cc2"
     end
     on_intel do
-      url "https://github.com/Jonnyan404/clip9/releases/download/v0.4.2/clip9-cli-v0.4.2-macos-x86_64.tar.gz"
-      sha256 "1c620c6ed07776bf71a86f0fb4874dc244031f742f9e045d8299ff05113cbfe3"
+      url "https://github.com/Jonnyan404/clip9/releases/download/v0.5.0/clip9-cli-v0.5.0-macos-x86_64.tar.gz"
+      sha256 "ac1458e38b4c32e35e075b2987c44ec69800ec7a47187e960671dbb9a5f5827f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Jonnyan404/clip9/releases/download/v0.4.2/clip9-cli-v0.4.2-linux-aarch64.tar.gz"
-      sha256 "1aecc1a0bf240684c7f58de0dd7fafe94bc76ef5d67dff699e5b8a224c0a2638"
+      url "https://github.com/Jonnyan404/clip9/releases/download/v0.5.0/clip9-cli-v0.5.0-linux-aarch64.tar.gz"
+      sha256 "3dd3ec9669fc45549fca9778587243eaf952b18e62e100e6c4bf9c3b90849db8"
     end
     on_intel do
-      url "https://github.com/Jonnyan404/clip9/releases/download/v0.4.2/clip9-cli-v0.4.2-linux-x86_64.tar.gz"
-      sha256 "b68ee145a2c284a3d04b8ec13b1e29dabcf5f889c731562360b1b717e6a0748f"
+      url "https://github.com/Jonnyan404/clip9/releases/download/v0.5.0/clip9-cli-v0.5.0-linux-x86_64.tar.gz"
+      sha256 "e6e980fd2415612df11d7f975cea44bdf0dc367fce2e65e7ab83a624cfb2a994"
     end
   end
 
