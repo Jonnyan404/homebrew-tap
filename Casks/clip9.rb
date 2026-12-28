@@ -1,15 +1,15 @@
 # 本文件由 clip9 的发布流程生成，别手改（下次发布会整份盖掉）。
 cask "clip9" do
-  version "0.5.1"
+  version "0.6.0"
 
   on_arm do
-    sha256 "1a2fb5fb85b2a2b783ebabbdeb5f78536f4de1b0e4d5f750100f67cac80e966b"
-    url "https://github.com/Jonnyan404/clip9/releases/download/v0.5.1/clip9-desktop-v0.5.1-macos-aarch64.dmg"
+    sha256 "47bd12fcade511384c52b6e8012175837c95ea75026c4cf4e2ca4967b8ea4f08"
+    url "https://github.com/Jonnyan404/clip9/releases/download/v0.6.0/clip9-desktop-v0.6.0-macos-aarch64.dmg"
   end
 
   on_intel do
-    sha256 "deae0c94c6d4407fbf626ad2527ee22524b82a21f867ff8082b5110aad0a36f9"
-    url "https://github.com/Jonnyan404/clip9/releases/download/v0.5.1/clip9-desktop-v0.5.1-macos-x86_64.dmg"
+    sha256 "a68f7ea3fdeaacc2811e57a43b75f4d56b450c8b8ad9a661369b5ebe1551ddce"
+    url "https://github.com/Jonnyan404/clip9/releases/download/v0.6.0/clip9-desktop-v0.6.0-macos-x86_64.dmg"
   end
 
   name "clip9"
